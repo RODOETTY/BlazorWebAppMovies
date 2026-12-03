@@ -55,7 +55,7 @@ public class SeedData
             },
             new Movie
             {
-                Title = "Furiosa: A Mad Max Saga",tes
+                Title = "Furiosa: A Mad Max Saga",
                 ReleaseDate = new DateOnly(2024, 5, 24),
                 Genre = "Sci-fi (Cyberpunk)",
                 Price = 13.49M,
