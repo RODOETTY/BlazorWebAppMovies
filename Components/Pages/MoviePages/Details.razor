@@ -27,6 +27,15 @@
             <dt class="col-sm-2">Rating</dt>
             <dd class="col-sm-10">@movie.Rating</dd>
             <dd class="col-sm-10">@movie.Price</dd>
+
+            <dt class="col-sm-2">Actors</dt>
+            @if (movie.Actors is not null)
+            {
+                foreach (var actor in movie.Actors)
+                {
+                    <dd class="col-sm-10">@actor.Name</dd>
+                }
+            }
         </dl>
         <div>
             <a href="@($"/movies/edit?id={movie.Id}")">Edit</a> |
