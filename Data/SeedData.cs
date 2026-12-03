@@ -44,6 +44,7 @@ public class SeedData
                 ReleaseDate = new DateOnly(1985, 7, 10),
                 Genre = "Sci-fi (Cyberpunk)",
                 Price = 3.55M,
+                Rating = "R"
             },
             new Movie
             {
