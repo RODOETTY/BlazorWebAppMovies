@@ -1,0 +1,11 @@
+﻿namespace BlazorWebAppMovies.Components.Pages.MoviePages {
+    public class Index {
+        ::deep tr {
+            height: 3em;
+        }
+
+            ::deep tr > td {
+                vertical-align: middle;
+            }
+    }
+}
